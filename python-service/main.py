@@ -28,6 +28,8 @@ from dotenv import load_dotenv
 # request path free of import work.
 from rag_chain import run_rag_chain
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
